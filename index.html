@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shaoxiang Xu | Student Portfolio</title>
+  <style>
+    :root { color-scheme: light; --paper: #f5f3eb; --ink: #182321; --accent: #285c4a; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.65 system-ui, sans-serif; }
+    header, main, footer { width: min(100% - 2.5rem, 64rem); margin-inline: auto; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.5rem; border-bottom: 1px solid #bac9bf; }
+    nav { display: flex; gap: 1.25rem; }
+    a { color: var(--accent); text-underline-offset: .25em; }
+    .intro { padding-block: clamp(3rem, 12vw, 7rem); }
+    .intro p:first-child { color: var(--accent); margin: 0; }
+    h1, h2, h3 { font-family: Georgia, serif; font-weight: normal; line-height: 1.12; }
+    h1 { font-size: clamp(3rem, 10vw, 7rem); margin: .18em 0; letter-spacing: -.06em; }
+    h2 { font-size: 2.3rem; margin: 0 0 1.25rem; }
+    h3 { font-size: 1.55rem; margin: 0 0 .75rem; }
+    p { max-width: 56ch; }
+    .projects { padding-bottom: 3rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+    article { background: #fffdf7; border-top: 3px solid var(--accent); padding: 1.25rem; }
+    article p { margin-bottom: 0; }
+    footer { border-top: 1px solid #bac9bf; padding-block: 1.25rem; color: var(--accent); }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Shaoxiang Xu</strong>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+    </nav>
+  </header>
+  <main>
+    <section id="about" class="intro" aria-labelledby="name">
+      <p>Xi’an Jiaotong-Liverpool University</p>
+      <h1 id="name">Shaoxiang Xu</h1>
+      <p>I am a student interested in computer networks, distributed computing and tools that make everyday study easier.</p>
+      <a href="#projects">Explore my coursework</a>
+    </section>
+    <section id="projects" class="projects" aria-labelledby="project-title">
+      <h2 id="project-title">Selected coursework</h2>
+      <div class="grid">
+        <article><h3>Video over sockets</h3><p>I built Python senders and receivers for TCP and UDP video streaming and compared their behaviour using Wireshark.</p></article>
+        <article><h3>Word counting</h3><p>I implemented MapReduce stages in Python and ran the same word-count task with Hadoop and Spark.</p></article>
+        <article><h3>Learning Mall timetable</h3><p>I prototyped a timetable that links scheduled classes to the relevant teaching week in Learning Mall.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer>Shaoxiang Xu · Student portfolio</footer>
+</body>
+</html>
